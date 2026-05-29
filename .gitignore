@@ -1,0 +1,9 @@
+# Ejecutables compilados
+minikernel
+
+# Archivos objeto temporales
+*.o
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
