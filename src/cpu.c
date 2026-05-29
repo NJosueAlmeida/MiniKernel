@@ -58,7 +58,7 @@ void* cpu_thread(void*arg){
                 pthread_mutex_unlock(&mutex); // Desbloqueamos el mutex
             }
             
-            // Separador simple al final del turno de procesamiento
+            // Separador 
             printf("--------------------------------------------------\n");
         }
 

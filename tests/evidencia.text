@@ -1,0 +1,80 @@
+Iniciando el sistema operativo, MiniKernel con Round Robin
+--------------------------------------------------
+Generando procesos
+--------------------------------------------------
+Proceso 1 generated: Burst Time = 4, Priority = 3, Arrival Time = 1
+CPU 0 ejecutando proceso PID 1 con ráfaga de 4 segundos
+Proceso 2 generated: Burst Time = 7, Priority = 0, Arrival Time = 3
+CPU 1 ejecutando proceso PID 2 con ráfaga de 7 segundos
+CPU 0 ha ejecutado el proceso PID 1 por 2 segundos, tiempo restante: 2 segundos
+--------------------------------------------------
+CPU 0 ejecutando proceso PID 1 con ráfaga de 4 segundos
+Proceso 3 generated: Burst Time = 5, Priority = 0, Arrival Time = 4
+CPU 1 ha ejecutado el proceso PID 2 por 2 segundos, tiempo restante: 5 segundos
+--------------------------------------------------
+CPU 1 ejecutando proceso PID 3 con ráfaga de 5 segundos
+Metricas: PID 1 terminado. Llegada: 1s, Ráfaga: 4s, Prioridad: 3, Fin: 5s | Retorno: 4s, Espera: 0s, Respuesta: 0s
+--------------------------------------------------
+CPU 0 ejecutando proceso PID 2 con ráfaga de 7 segundos
+Proceso 4 generated: Burst Time = 1, Priority = 1, Arrival Time = 6
+CPU 1 ha ejecutado el proceso PID 3 por 2 segundos, tiempo restante: 3 segundos
+--------------------------------------------------
+CPU 1 ejecutando proceso PID 4 con ráfaga de 1 segundos
+CPU 0 ha ejecutado el proceso PID 2 por 2 segundos, tiempo restante: 3 segundos
+--------------------------------------------------
+CPU 0 ejecutando proceso PID 3 con ráfaga de 5 segundos
+Metricas: PID 4 terminado. Llegada: 6s, Ráfaga: 1s, Prioridad: 1, Fin: 8s | Retorno: 2s, Espera: 1s, Respuesta: 0s
+--------------------------------------------------
+CPU 1 ejecutando proceso PID 2 con ráfaga de 7 segundos
+Proceso 5 generated: Burst Time = 1, Priority = 2, Arrival Time = 8
+CPU 0 ha ejecutado el proceso PID 3 por 2 segundos, tiempo restante: 1 segundos
+--------------------------------------------------
+CPU 0 ejecutando proceso PID 5 con ráfaga de 1 segundos
+CPU 1 ha ejecutado el proceso PID 2 por 2 segundos, tiempo restante: 1 segundos
+--------------------------------------------------
+CPU 1 ejecutando proceso PID 3 con ráfaga de 5 segundos
+Proceso 6 generated: Burst Time = 7, Priority = 2, Arrival Time = 10
+Metricas: PID 5 terminado. Llegada: 8s, Ráfaga: 1s, Prioridad: 2, Fin: 10s | Retorno: 2s, Espera: 1s, Respuesta: 0s
+--------------------------------------------------
+CPU 0 ejecutando proceso PID 2 con ráfaga de 7 segundos
+Metricas: PID 3 terminado. Llegada: 4s, Ráfaga: 5s, Prioridad: 0, Fin: 11s | Retorno: 7s, Espera: 2s, Respuesta: 1s
+--------------------------------------------------
+CPU 1 ejecutando proceso PID 6 con ráfaga de 7 segundos
+Metricas: PID 2 terminado. Llegada: 3s, Ráfaga: 7s, Prioridad: 0, Fin: 11s | Retorno: 8s, Espera: 1s, Respuesta: 0s
+--------------------------------------------------
+Proceso 7 generated: Burst Time = 9, Priority = 0, Arrival Time = 12
+CPU 0 ejecutando proceso PID 7 con ráfaga de 9 segundos
+CPU 1 ha ejecutado el proceso PID 6 por 2 segundos, tiempo restante: 5 segundos
+--------------------------------------------------
+CPU 1 ejecutando proceso PID 6 con ráfaga de 7 segundos
+CPU 0 ha ejecutado el proceso PID 7 por 2 segundos, tiempo restante: 7 segundos
+--------------------------------------------------
+CPU 0 ejecutando proceso PID 7 con ráfaga de 9 segundos
+CPU 1 ha ejecutado el proceso PID 6 por 2 segundos, tiempo restante: 3 segundos
+--------------------------------------------------
+CPU 1 ejecutando proceso PID 6 con ráfaga de 7 segundos
+CPU 0 ha ejecutado el proceso PID 7 por 2 segundos, tiempo restante: 5 segundos
+--------------------------------------------------
+CPU 0 ejecutando proceso PID 7 con ráfaga de 9 segundos
+CPU 1 ha ejecutado el proceso PID 6 por 2 segundos, tiempo restante: 1 segundos
+--------------------------------------------------
+CPU 1 ejecutando proceso PID 6 con ráfaga de 7 segundos
+CPU 0 ha ejecutado el proceso PID 7 por 2 segundos, tiempo restante: 3 segundos
+--------------------------------------------------
+CPU 0 ejecutando proceso PID 7 con ráfaga de 9 segundos
+Metricas: PID 6 terminado. Llegada: 10s, Ráfaga: 7s, Prioridad: 2, Fin: 18s | Retorno: 8s, Espera: 1s, Respuesta: 0s
+--------------------------------------------------
+CPU 0 ha ejecutado el proceso PID 7 por 2 segundos, tiempo restante: 1 segundos
+--------------------------------------------------
+CPU 0 ejecutando proceso PID 7 con ráfaga de 9 segundos
+Metricas: PID 7 terminado. Llegada: 12s, Ráfaga: 9s, Prioridad: 0, Fin: 20s | Retorno: 8s, Espera: 0s, Respuesta: 0s
+--------------------------------------------------
+CPU 1 hilo terminado su ejecución
+CPU 0 hilo terminado su ejecución
+         Resumen de las métricas usando Stallings
+Total de procesos ejecutados: 7
+Throughput del sistema      : 0.33 procesos/segundo
+Tiempo de Respuesta Promedio : 0.14 segundos
+Tiempo de Retorno Promedio : 5.57 segundos
+Tiempo de Espera Promedio :    0.86 segundos
+MiniKernel ha finalizado su ejecución

@@ -35,6 +35,7 @@ MiniKernel/
 │   └── evidencia.txt
 ├── Makefile
 └── README.md
+```
 
 ## Modelo de Datos y Estados
 
