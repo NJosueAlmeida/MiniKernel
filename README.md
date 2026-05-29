@@ -19,6 +19,7 @@ Lanzamiento de la simulación:
 
 ## Organización del Repositorio
 
+```text
 MiniKernel/
 ├── include/
 │   ├── pcb.h
@@ -30,6 +31,8 @@ MiniKernel/
 │   ├── queue.c
 │   ├── cpu.c
 │   └── metrics.c
+├── tests/
+│   └── evidencia.txt
 ├── Makefile
 └── README.md
 
@@ -69,8 +72,5 @@ Representan el hardware del sistema mediante dos hilos activos. Tienen la respon
 ### Parámetros de Round Robin
 El tiempo de concesión máximo para cada ráfaga se fijó en 2 segundos. Cualquier proceso que exceda este límite es interrumpido de inmediato, reingresado al final de la estructura FIFO y despojado de la CPU mediante un cambio de contexto.
 
-### Reporte de Desempeño del Sistema (Criterios de Stallings)
-Rendimiento Global (Throughput): 0.33 procesos/segundo
-Retardo de Atención Promedio (Response Time): 0.14 segundos
-Tiempo Total en Sistema Promedio (Turnaround Time): 5.57 segundos
-Tiempo de Retención en Cola Promedio (Waiting Time): 0.86 segundos
+### Módulo de Validación (Carpeta tests)
+La carpeta tests contiene el archivo evidencia.txt, el cual almacena una captura en texto plano de una ejecución real completa del sistema. Sirve como registro histórico para validar la consistencia de los tiempos de llegada, ráfagas, y comprobar que el cálculo de las métricas finales de Stallings sea matemáticamente correcto ante variaciones aleatorias.
